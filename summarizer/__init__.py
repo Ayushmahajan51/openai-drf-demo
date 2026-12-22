@@ -1,0 +1,1 @@
+"""Ticket summarizer Django app."""
